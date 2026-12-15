@@ -1,18 +1,16 @@
-![Emprowler: Eduardo Colin Morán, redes, ciberseguridad y Kubernetes](./banner.svg)
+![Emprowler: redes, ciberseguridad y Kubernetes](./banner.svg)
 
 ### Construyo redes, busco sus vulnerabilidades y automatizo la respuesta.
 
-Ingeniero en sistemas con grado de Maestria en Sistemas Computacionales. Trabajo con infraestructura Cisco, Linux, Kubernetes y DevSecOps.
+Ingeniero en sistemas. Trabajo con infraestructura Cisco, Linux, Kubernetes y DevSecOps.
 
 ## `> ls ./proyectos`
-
-<!-- Cuando un repo sea público, convierte su nombre en enlace: [Nombre](https://github.com/Eduardo123as/repositorio) -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Chaos Resilience Platform
+### [Chaos Resilience Platform](https://github.com/Eduardo123as/chaos-resilience)
 Un LLM local investiga la causa raíz de las vulnerabilidades que encuentra Trivy. Corre solo con CPU.
 
 `K3s` `Trivy` `Ollama` `qwen2.5`
@@ -20,20 +18,20 @@ Un LLM local investiga la causa raíz de las vulnerabilidades que encuentra Triv
 </td>
 <td width="50%" valign="top">
 
-### VulnManager
-Gestión de vulnerabilidades con dos motores de escaneo, cola de trabajos y observabilidad.
+### [VulnManager](https://github.com/Eduardo123as/vulnmanager)
+Escanea imágenes de contenedor, guarda los hallazgos y los expone como métricas.
 
-`Trivy` `OpenVAS` `Redis` `PostgreSQL` `Grafana` `Loki`
+`FastAPI` `Trivy` `Redis` `PostgreSQL` `Grafana`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### GitHub Portfolio API
-API en Rust que alimenta un portafolio web, desplegada en Railway.
+### [Rust GitHub API](https://github.com/iseu-dev-git/rust-github-api)
+API en Rust que consulta GitHub y alimenta un portafolio web.
 
-`Rust` `Actix-web` `Railway`
+`Rust` `Actix-web`
 
 </td>
 <td width="50%" valign="top">
@@ -68,7 +66,6 @@ flowchart LR
 **Seguridad y observabilidad**
 
 ![Trivy](https://img.shields.io/badge/Trivy-07110b?style=for-the-badge&logo=trivy&logoColor=39ff88)
-![OpenVAS](https://img.shields.io/badge/OpenVAS-07110b?style=for-the-badge)
 ![Prometheus](https://img.shields.io/badge/Prometheus-07110b?style=for-the-badge&logo=prometheus&logoColor=39ff88)
 ![Grafana](https://img.shields.io/badge/Grafana-07110b?style=for-the-badge&logo=grafana&logoColor=39ff88)
 
@@ -81,5 +78,4 @@ flowchart LR
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-07110b?style=for-the-badge&logo=postgresql&logoColor=39ff88)
 ![Redis](https://img.shields.io/badge/Redis-07110b?style=for-the-badge&logo=redis&logoColor=39ff88)
 
-
--->
+**Autor:** Emprowler
