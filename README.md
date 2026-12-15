@@ -2,7 +2,7 @@
 
 ### Construyo redes, busco sus vulnerabilidades y automatizo la respuesta.
 
-Ingeniero en sistemas en Toluca, México. Trabajo con infraestructura Cisco, Linux, Kubernetes y DevSecOps.
+Ingeniero en sistemas con grado de Maestria en Sistemas Computacionales. Trabajo con infraestructura Cisco, Linux, Kubernetes y DevSecOps.
 
 ## `> ls ./proyectos`
 
